@@ -23,7 +23,7 @@ scanner:
   launched: 2026-04-17
   dashboard: https://blog.cloudflare.com/aeo/
   skills:
-    scan-site: sha256:8aabe99a6cb2ebb3d60490fa759f33bbd1fe8a1b89b827968ae77c579671bca6
+    scan-site: sha256:d26f83f49615a7faff536ae60e2439fd486e7d511a8d64bcedb5f46646dc6f80
     robots-txt: sha256:7e5e73a545bc778506458904303b07ac7eebd570e48ce9815ee5189efd859bb7
     ai-rules: sha256:1616529afa5d5650e9354f75524bf351cfd386d1171a24cd2808016e050a0ef8
     content-signals: sha256:810108b0171c9c16ead091d5d7e9b5d0c72086b5dc6ef2b4e84fece01d72a91e
@@ -31,6 +31,7 @@ scanner:
     llms-txt: sha256:8f2bf0bce629d57d82d81076742e2f94d2b2942aa0b9a844ca69ed054abdd8a6
     llms-full-txt: sha256:f663d4e27bbe7c11dacc2589fdd34706224bea66b9726bf02e5da4f0b09f85a6
     markdown-negotiation: sha256:a230108a9586ed530945b91d49d86163e38a6687ad1b08f60ec08e2cb99f1ed7
+    search-for-agents: sha256:27f50f8938e84f2ab39bd06b34394f887ea9cbe37c9101b32195f04dc03c88c3
     web-bot-auth: sha256:137ad0403112cd71cea5237c5747a848cb15c249b05d87b5ce47cd7613d7d5da
     mcp-server-card: sha256:9a1af2376a9741bc29f97ff40120a7f115c1618188d40f2c9674b729485bd0d8
     a2a-agent-card: sha256:c7b343119da4c35d79b578e5aa505260ae7524daefbbaf0be851445b8eaa6470
@@ -47,6 +48,7 @@ scanner:
     link-headers: sha256:90e89e75a88634a1f009813095fe5cf89d771c483dec3da074a108a998493d92
     dns-aid: sha256:f84b55c0855cb51805a023580d00b5b8047c0fb89ba03ea4c28317a06c857a9b
     acp: sha256:c461b3c222d19f42a07b3c2787e8a50c07fa9d2c48f20447970f973fdfc93958
+    personal-agent-protocol: sha256:bae119ecb496d9fc0ce4804b2df89344da00a42a660a68c6ea28d0e7558b31c0
 
 # The ladder, as published in the scanner's scan-site SKILL.md.
 levels:
